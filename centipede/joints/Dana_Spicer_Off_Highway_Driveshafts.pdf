@@ -1,0 +1,502 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>404</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+
+    <!-- Favicons-->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <meta name="msapplication-TileColor" content="#ffffff">
+
+        <link href="https://www.dana.com/404/" rel="canonical" />
+
+    
+
+    <!-- OG tags -->
+    <meta property="og:site_name" content="DANA" />
+    <meta property="og:title" content="404" />
+        <meta property="og:image" content="https://www.dana.com/Static/img/fb_share.jpg" />
+
+
+
+
+    <link rel="stylesheet" href="/Static/fonts/all.css" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7" />
+    <link rel="stylesheet" href="/Static/fonts/fontface.css" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7" />
+    <link rel="stylesheet" href="/Static/css/lighbox-slider/simplelightbox.css" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7" />
+    <link rel="stylesheet" href="/Static/css/lighbox-slider/custom-lightbox.css" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7" />
+    <link rel="stylesheet" href="/Build/js/app.css" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7" />
+    <link rel="stylesheet" href="/Build/styles/vendor.css" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7" />
+    <link rel="stylesheet" href="/Build/styles/main.min.css" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7" />
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+            <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7">
+
+
+
+    <script type="text/javascript" src="/Static/js/modernizr.min.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+    <script type="text/javascript" src="/Static/js/polyfill.min.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+    <script type="text/javascript" src="/Static/js/jquery-3.7.1.min.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+
+
+
+
+
+    <script nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7">
+!function(T,l,y){var S=T.location,k="script",D="instrumentationKey",C="ingestionendpoint",I="disableExceptionTracking",E="ai.device.",b="toLowerCase",w="crossOrigin",N="POST",e="appInsightsSDK",t=y.name||"appInsights";(y.name||T[e])&&(T[e]=t);var n=T[t]||function(d){var g=!1,f=!1,m={initialize:!0,queue:[],sv:"5",version:2,config:d};function v(e,t){var n={},a="Browser";return n[E+"id"]=a[b](),n[E+"type"]=a,n["ai.operation.name"]=S&&S.pathname||"_unknown_",n["ai.internal.sdkVersion"]="javascript:snippet_"+(m.sv||m.version),{time:function(){var e=new Date;function t(e){var t=""+e;return 1===t.length&&(t="0"+t),t}return e.getUTCFullYear()+"-"+t(1+e.getUTCMonth())+"-"+t(e.getUTCDate())+"T"+t(e.getUTCHours())+":"+t(e.getUTCMinutes())+":"+t(e.getUTCSeconds())+"."+((e.getUTCMilliseconds()/1e3).toFixed(3)+"").slice(2,5)+"Z"}(),iKey:e,name:"Microsoft.ApplicationInsights."+e.replace(/-/g,"")+"."+t,sampleRate:100,tags:n,data:{baseData:{ver:2}}}}var h=d.url||y.src;if(h){function a(e){var t,n,a,i,r,o,s,c,u,p,l;g=!0,m.queue=[],f||(f=!0,t=h,s=function(){var e={},t=d.connectionString;if(t)for(var n=t.split(";"),a=0;a<n.length;a++){var i=n[a].split("=");2===i.length&&(e[i[0][b]()]=i[1])}if(!e[C]){var r=e.endpointsuffix,o=r?e.location:null;e[C]="https://"+(o?o+".":"")+"dc."+(r||"services.visualstudio.com")}return e}(),c=s[D]||d[D]||"",u=s[C],p=u?u+"/v2/track":d.endpointUrl,(l=[]).push((n="SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details)",a=t,i=p,(o=(r=v(c,"Exception")).data).baseType="ExceptionData",o.baseData.exceptions=[{typeName:"SDKLoadFailed",message:n.replace(/\./g,"-"),hasFullStack:!1,stack:n+"\nSnippet failed to load ["+a+"] -- Telemetry is disabled\nHelp Link: https://go.microsoft.com/fwlink/?linkid=2128109\nHost: "+(S&&S.pathname||"_unknown_")+"\nEndpoint: "+i,parsedStack:[]}],r)),l.push(function(e,t,n,a){var i=v(c,"Message"),r=i.data;r.baseType="MessageData";var o=r.baseData;return o.message='AI (Internal): 99 message:"'+("SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details) ("+n+")").replace(/\"/g,"")+'"',o.properties={endpoint:a},i}(0,0,t,p)),function(e,t){if(JSON){var n=T.fetch;if(n&&!y.useXhr)n(t,{method:N,body:JSON.stringify(e),mode:"cors"});else if(XMLHttpRequest){var a=new XMLHttpRequest;a.open(N,t),a.setRequestHeader("Content-type","application/json"),a.send(JSON.stringify(e))}}}(l,p))}function i(e,t){f||setTimeout(function(){!t&&m.core||a()},500)}var e=function(){var n=l.createElement(k);n.src=h;var e=y[w];return!e&&""!==e||"undefined"==n[w]||(n[w]=e),n.onload=i,n.onerror=a,n.onreadystatechange=function(e,t){"loaded"!==n.readyState&&"complete"!==n.readyState||i(0,t)},n}();y.ld<0?l.getElementsByTagName("head")[0].appendChild(e):setTimeout(function(){l.getElementsByTagName(k)[0].parentNode.appendChild(e)},y.ld||0)}try{m.cookie=l.cookie}catch(p){}function t(e){for(;e.length;)!function(t){m[t]=function(){var e=arguments;g||m.queue.push(function(){m[t].apply(m,e)})}}(e.pop())}var n="track",r="TrackPage",o="TrackEvent";t([n+"Event",n+"PageView",n+"Exception",n+"Trace",n+"DependencyData",n+"Metric",n+"PageViewPerformance","start"+r,"stop"+r,"start"+o,"stop"+o,"addTelemetryInitializer","setAuthenticatedUserContext","clearAuthenticatedUserContext","flush"]),m.SeverityLevel={Verbose:0,Information:1,Warning:2,Error:3,Critical:4};var s=(d.extensionConfig||{}).ApplicationInsightsAnalytics||{};if(!0!==d[I]&&!0!==s[I]){var c="onerror";t(["_"+c]);var u=T[c];T[c]=function(e,t,n,a,i){var r=u&&u(e,t,n,a,i);return!0!==r&&m["_"+c]({message:e,url:t,lineNumber:n,columnNumber:a,error:i}),r},d.autoExceptionInstrumented=!0}return m}(y.cfg);function a(){y.onInit&&y.onInit(n)}(T[t]=n).queue&&0===n.queue.length?(n.queue.push(a),n.trackPageView({})):a()}(window,document,{src: "https://js.monitor.azure.com/scripts/b/ai.2.gbl.min.js", crossOrigin: "anonymous", cfg: { instrumentationKey:'ab714429-7073-4111-961d-50bcd773c607', disableCookiesUsage: false }});
+</script>
+
+        <!-- Google Tag Manager -->
+        <script nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7">
+            (function (w, d, s, l, i) {
+                w[l] = w[l] || []; w[l].push({
+                    'gtm.start':
+                        new Date().getTime(), event: 'gtm.js'
+                }); var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                        'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+            })(window, document, 'script', 'dataLayer', 'GTM-TP33NTK');</script>
+        <!-- End Google Tag Manager -->
+        <script type="text/javascript" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7">var appInsights = window.appInsights || function (config) { function t(config) { i[config] = function () { var t = arguments; i.queue.push(function () { i[config].apply(i, t) }) } } var i = { config: config }, u = document, e = window, o = "script", s = "AuthenticatedUserContext", h = "start", c = "stop", l = "Track", a = l + "Event", v = l + "Page", r, f; setTimeout(function () { var t = u.createElement(o); t.src = config.url || "https://az416426.vo.msecnd.net/scripts/a/ai.0.js"; t.setAttribute("integrity","sha384-5No6tpIIf+EesEaiL7XZ15x5q5SpWiiVNvjQw8kZU38+G0UZf/xX52L4mhrBHvy7"); t.setAttribute("crossorigin","anonymous"); u.getElementsByTagName(o)[0].parentNode.appendChild(t) }); try { i.cookie = u.cookie } catch (y) { } for (i.queue = [], r = ["Event", "Exception", "Metric", "PageView", "Trace", "Dependency"]; r.length;)t("track" + r.pop()); return t("set" + s), t("clear" + s), t(h + a), t(c + a), t(h + v), t(c + v), t("flush"), config.disableExceptionTracking || (r = "onerror", t("_" + r), f = e[r], e[r] = function (config, t, u, e, o) { var s = f && f(config, t, u, e, o); return s !== !0 && i["_" + r](config, t, u, e, o), s }), i }({ instrumentationKey: "647d9922-6321-4586-89c1-0c4ea5f66f85", sdkExtension: "a" }); window.appInsights = appInsights; appInsights.queue && appInsights.queue.length === 0 && appInsights.trackPageView();</script>
+</head>
+
+<body class="p-404">
+
+        <!-- Google Tag Manager (noscript) -->
+        <noscript>
+            <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TP33NTK"
+                    height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        </noscript>
+        <!-- End Google Tag Manager (noscript) -->
+    <nav>
+        <a href="#main-content" class="JumpNav">Skip to main content</a>
+        <a href="#main-navigation" class="JumpNav">Skip to main navigation</a>
+        <a href="#footer" class="JumpNav">Skip to footer</a>
+    </nav>
+
+    
+
+    
+
+
+
+
+
+
+
+<div class="side-menu">
+
+
+<form action="/search/" id="header-search-form" method="get">            <div class="input-group">
+                <label class="sr-only" for="site-search-side">Search History, market, locations... </label>
+                <input type="text" class="form-control" name="q" id="site-search-side" title="Search this website" placeholder="Search this website">
+
+                <div class="input-group-append">
+                    <button class="btn btn-secondary" type="submit">
+                        <i class="fal fa-search"><span class="sr-only">Search this website</span></i>
+                    </button>
+                </div>
+            </div>
+</form>
+
+    <div class="menu-sec">
+        <nav class='animated bounceInDown'>
+
+
+                <ul>
+
+                    <li class=""><div class="flex"><a href="/company/" title="Company" target="">Company</a><button class="toggle-dropdown fa fa-angle-down"><span class="sr-only">Toggle Navigation</span></button></div><ul class="sub-menu"><li class=""><a href="/company/" title="Overview" target="">Overview</a></li><li class=""><a href="" title="Sustainability" target="">Sustainability</a></li><li class=""><a href="/company/vision-mission-values/" title="Vision, Mission, and Values" target="">Vision, Mission, and Values</a></li><li class=""><a href="/company/history/" title="History" target="">History</a></li><li class=""><a href="/company/innovation-technology/" title="Innovation and Technology" target="">Innovation and Technology</a></li><li class=""><a href="/company/leadership/" title="Leadership" target="">Leadership</a></li><li class=""><a href="/company/brands/" title="Brands" target="">Brands</a></li></ul></li><li class=""><div class="flex"><a href="/markets/" title="Markets" target="">Markets</a><button class="toggle-dropdown fa fa-angle-down"><span class="sr-only">Toggle Navigation</span></button></div><ul class="sub-menu"><li class=""><a href="/markets/light-vehicle/" title="Light Vehicle" target="">Light Vehicle</a></li><li class=""><a href="/markets/commercial-vehicle/" title="Commercial Vehicle" target="">Commercial Vehicle</a></li><li class=""><a href="/markets/aftermarket/" title="Aftermarket" target="">Aftermarket</a></li></ul></li><li class=""><div class="flex"><a href="/products/" title="Products" target="">Products</a><button class="toggle-dropdown fa fa-angle-down"><span class="sr-only">Toggle Navigation</span></button></div><ul class="sub-menu"><li class=""><a href="/products/light-vehicle/" title="Light Vehicle" target="">Light Vehicle</a></li><li class=""><a href="/products/commercial-vehicle/" title="Commercial Vehicle" target="">Commercial Vehicle</a></li><li class=""><a href="https://www.danaaftermarket.com" title="Aftermarket" target="">Aftermarket</a></li><li class=""><a href="/products/hydraulics/" title="Hydraulics" target="">Hydraulics</a></li></ul></li><li class=""><div class="flex"><a href="/e-mobility/" title="e-Mobility" target="">e-Mobility</a><button class="toggle-dropdown fa fa-angle-down"><span class="sr-only">Toggle Navigation</span></button></div><ul class="sub-menu"><li class=""><a href="/e-mobility/" title="Overview" target="">Overview</a></li><li class=""><a href="/e-mobility/why-electrify-with-dana/" title="Why Electrify with Dana" target="">Why Electrify with Dana</a></li></ul></li><li class=""><div class="flex"><a href="/contact/" title="Contact" target="">Contact</a><button class="toggle-dropdown fa fa-angle-down"><span class="sr-only">Toggle Navigation</span></button></div><ul class="sub-menu"><li class=""><a href="/contact/" title="Overview" target="">Overview</a></li><li class=""><a href="/contact/locations/" title="Locations" target="">Locations</a></li></ul></li>
+
+                            <li class="small-menu">
+
+                                <a href="https://jobs.dana.com/" title="Careers" >
+                                    Careers <span class="sr-only"></span>
+                                </a>
+
+                            </li>
+                            <li class="small-menu">
+
+                                <a href="https://danaincorporated.gcs-web.com/" title="Investors" >
+                                    Investors <span class="sr-only"></span>
+                                </a>
+
+                            </li>
+                            <li class="small-menu">
+
+                                <a href="/newsroom/" title="Newsroom" >
+                                    Newsroom <span class="sr-only"></span>
+                                </a>
+
+                            </li>
+                            <li class="small-menu">
+
+                                <a href="/suppliers/" title="Suppliers" >
+                                    Suppliers <span class="sr-only">Suppliers</span>
+                                </a>
+
+                            </li>
+                            <li class="small-menu">
+
+                                <a href="/resource-library/" title="Resources" >
+                                    Resources <span class="sr-only">Resources</span>
+                                </a>
+
+                            </li>
+
+
+                </ul>
+
+        </nav>
+    </div>
+</div>
+
+<header id="header">
+    <div class="row wide-gutters-xl normal-gutters-lg narrow-gutters">
+        <div class="col">
+            <div class="homepage-link">
+                <a href="/" class="logo">
+                    <img src="/globalassets/dana_logo.png" alt="Dana | Home" />
+                </a>
+            </div>
+        </div>
+        <div class="col-auto align-self-center">
+            <div class="navigation menu-wrapper" id="main-navigation" aria-label="Main Navigation">
+                <ul class="moncur-dropdown sf-menu">
+
+<li class=" pid-177"><a href="/company/" class="">Company</a><ul class="dropdown-submenu"><li class=""><a href="/company/">Overview</a></li><li class=""><a href="/company/Sustainability/2024-sustainability-report/">Sustainability</a></li><li class=""><a href="/company/vision-mission-values/">Vision, Mission, and Values</a></li><li class=""><a href="/company/history/">History</a></li><li class=""><a href="/company/innovation-technology/">Innovation and Technology</a></li><li class=""><a href="/company/leadership/">Leadership</a></li><li class=""><a href="/company/brands/">Brands</a></li></ul></li><li class=" pid-145"><a href="/markets/" class="">Markets</a><ul class="dropdown-submenu"><li class=""><a href="/markets/light-vehicle/">Light Vehicle</a></li><li class=""><a href="/markets/commercial-vehicle/">Commercial Vehicle</a></li><li class=""><a href="/markets/aftermarket/">Aftermarket</a></li></ul></li><li class=" pid-3788"><a href="/products" title="Products">Products</a><div class="dropdown-submenu mega-submenu"><div class="mega"><div class="row gutters-lg-wide"><div class="col-4"><a href="/products/light-vehicle/" title="Light Vehicle" target="" class=" d-block semi-bold text-blue ">Light Vehicle</a><div class="divide-10"></div><ul><li class=""><a href="/products/light-vehicle/passenger-car/" title="Passenger Car" target="">Passenger Car</a></li><li class=""><a href="/products/light-vehicle/light-truck/" title="Light Truck" target="">Light Truck</a></li><li class=""><a href="/products/light-vehicle/suv-cuv/" title="SUV/CUV" target="">SUV/CUV</a></li><li class=""><a href="/products/light-vehicle/high-performance-vehicle/" title="High-Performance Vehicle" target="">High-Performance Vehicle</a></li><li class=""><a href="/products/light-vehicle/van/" title="Van" target="">Van</a></li><li class=""><a href="/products/light-vehicle/specialty-electric-vehicle/" title="Specialty Electric Vehicle" target="">Specialty Electric Vehicle</a></li><li class=""><a href="/products/light-vehicle/defense/" title="Defense" target="">Defense</a></li></ul></div><div class="col-4"><a href="/products/commercial-vehicle/" title="Commercial Vehicle" target="" class=" d-block semi-bold text-blue ">Commercial Vehicle</a><div class="divide-10"></div><ul><li class=""><a href="/products/commercial-vehicle/linehaul/" title="Linehaul" target="">Linehaul</a></li><li class=""><a href="/products/commercial-vehicle/heavy-haul/" title="Heavy-Haul" target="">Heavy-Haul</a></li><li class=""><a href="/products/commercial-vehicle/medium-duty/" title="Medium-Duty" target="">Medium-Duty</a></li><li class=""><a href="/products/commercial-vehicle/vocational/" title="Vocational" target="">Vocational</a></li><li class=""><a href="/products/commercial-vehicle/defense/" title="Defense" target="">Defense</a></li></ul></div><div class="col-4"><a href="https://www.danaaftermarket.com" title="Aftermarket" target="" class=" d-block semi-bold text-blue ">Aftermarket</a><div class="divide-10"></div><ul></ul><div class="divide-10"></div><a href="/products/hydraulics/" title="Hydraulics" target="" class=" d-block semi-bold text-blue ">Hydraulics</a><div class="divide-10"></div><ul></ul></div></div><div class="banner-small-top text-right"><a class="link" href="/salestermsandconditions" title="Sales T&amp;C">Sales Terms and Conditions</a></div></div></div></li><li class=" pid-228"><a href="/e-mobility/" class="">e-Mobility</a><ul class="dropdown-submenu"><li class=""><a href="/e-mobility/">Overview</a></li><li class=""><a href="/e-mobility/why-electrify-with-dana/">Why Electrify with Dana</a></li></ul></li><li class=" pid-168"><a href="/contact/" class="">Contact</a><ul class="dropdown-submenu"><li class=""><a href="/contact/">Overview</a></li><li class=""><a href="/contact/locations/">Locations</a></li></ul></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="col-auto align-self-center">
+            <div class="navigation sub-links">
+
+<ul>
+        <li>
+            <a href="https://jobs.dana.com/">Careers</a>
+        </li>
+        <li>
+            <a href="https://danaincorporated.gcs-web.com/">Investors</a>
+        </li>
+        <li>
+            <a href="/newsroom/">Newsroom</a>
+        </li>
+        <li>
+            <a href="/suppliers/">Suppliers</a>
+        </li>
+</ul>            </div>
+        </div>
+        <div class="col-auto align-self-center search-column">
+                <a href="#" id="search-toggle" title="search" class="search text-white">
+                    <div class="fal search-icon"></div>
+                    <span class="search-text">&nbsp;Search</span>
+                </a>
+        </div>
+        <div class="mobile-toggle-menu col-auto align-self-center">
+            <div class="nav-toggle" id="nav-icon1">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+
+<form action="/search/" method="get">            <div class="input-group" id="search-bar">
+                <label class="sr-only" for="site-search">Search History, market, locations... </label>
+                <input type="text" class="form-control" name="q" id="site-search" placeholder="Search..." title="Site Search">
+            </div>
+            <div class="input-group-append">
+                <button id="SearchButton" class="btn btn-secondary" type="submit">
+                    <i class="fal fa-search"><span class="sr-only">Search this website</span></i>
+                </button>
+            </div>
+</form>
+</header>    
+    
+
+
+    <div class="body-wrapper " id="main-content" aria-label="Main Content">
+        
+    
+
+
+
+        <div class="header-margin"></div>
+
+
+
+
+        
+
+
+
+
+<div class="container">
+
+
+
+<nav class="breadcrumbs banner-gutter-top" aria-label="breadcrumb">
+    <ul class="">
+        <li class="">
+            <a href="/">Home</a>
+        </li>
+        <li>404</li>
+    </ul>
+</nav>
+</div>
+
+    <div class="banner-small banner-md banner-xl-large">
+        <div class="container">
+            <div class="row wide-gutters-xl">
+                <div class="col-md-3">
+
+
+
+
+
+
+<div class="content-nav">
+        <a href="javascript:;" class="side-menu_expand">404</a>
+    <ul class="side-nav-list">
+    </ul>
+</div>
+                    <div class="d-none d-md-block">
+                        
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <div class="divide-10 divide-md-0"></div>
+                    
+
+
+
+
+
+
+
+<h1>404</h1>
+<h2>Page Not Found</h2>
+<p>We can't seem to find the page you are looking for.</p>
+<p><a class="link" href="/">Back To Home</a></p>
+
+
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+        
+    
+
+
+
+<footer id="footer" aria-label="Footer">
+    <div class="footer-top banner-small banner-sm-medium banner-lg banner-xl-large">
+        <div class="container">
+            <div class="text-md-right d-none d-lg-block">
+                <div class="divide-50 divide-md-0"></div>
+                    <ul class="footer-list--inline">
+                            <li>
+                                <a href="https://jobs.dana.com/" >
+                                    Careers <span class="sr-only"></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://danaincorporated.gcs-web.com/" >
+                                    Investors <span class="sr-only"></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/newsroom/" >
+                                    Newsroom <span class="sr-only"></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/suppliers/" >
+                                    Suppliers <span class="sr-only">Suppliers</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/resource-library/" >
+                                    Resources <span class="sr-only">Resources</span>
+                                </a>
+                            </li>
+                    </ul>
+                <div class="footer-break"></div>
+            </div>
+
+            <div class="row wide-gutters-lg">
+                <div class="col-xs-4 col-md-auto">
+                    
+<div><div class="block-epi  footerresourceblock  ">
+
+
+
+    <div class="annual-report">
+        <span class="footer-title d-block" >2025 10-K Filing</span>
+        <div class="divide-10"></div>
+        <a href="https://danaincorporated.gcs-web.com/static-files/482c9c40-3c20-4469-bc3a-a7c7ec3d2e67" class="link">Learn More<span class="sr-only"> about our Annual Report</span> </a>
+    </div>
+</div></div>
+                </div>
+                <div class="col-xs text-center text-xs-left">
+                    <div class="divide-50 divide-xs-0"></div>
+                    <div class="row menu-row">
+                        <div class="col-md-4 col-xl"><span class="footer-title"><a href="/company/" title="Company">Company</a></span><ul class='footer-list d-none d-md-block'><li><a href="/company/Sustainability/2024-sustainability-report/">Sustainability</a></li><li><a href="/company/vision-mission-values/">Vision, Mission, and Values</a></li><li><a href="/company/history/">History</a></li><li><a href="/company/innovation-technology/">Innovation and Technology</a></li><li><a href="/company/leadership/">Leadership</a></li><li><a href="/company/brands/">Brands</a></li></ul></div><div class="col-md-4 col-xl"><span class="footer-title"><a href="/markets/" title="Markets">Markets</a></span><ul class='footer-list d-none d-md-block'><li><a href="/markets/light-vehicle/">Light Vehicle</a></li><li><a href="/markets/commercial-vehicle/">Commercial Vehicle</a></li><li><a href="/markets/aftermarket/">Aftermarket</a></li></ul></div><div class="col-md-4 col-xl"><span class="footer-title"><a href="/products/" title="Products">Products</a></span><ul class='footer-list d-none d-md-block'><li><a href="/products/light-vehicle/">Light Vehicle</a></li><li><a href="/products/commercial-vehicle/">Commercial Vehicle</a></li><li><a href="https://www.danaaftermarket.com/">Aftermarket</a></li><li><a href="/products/hydraulics/">Hydraulics</a></li></ul></div><div class="col-md-4 col-xl"><span class="footer-title"><a href="/e-mobility/" title="e-Mobility">e-Mobility</a></span><ul class='footer-list d-none d-md-block'><li><a href="/e-mobility/why-electrify-with-dana/">Why Electrify with Dana</a></li></ul></div><div class="col-md-4 col-xl"><span class="footer-title"><a href="/contact/" title="Contact">Contact</a></span><ul class='footer-list d-none d-md-block'><li><a href="/contact/locations/">Locations</a></li></ul></div>
+                    </div>
+                </div>
+                <div class="col-xs col-md-12 d-lg-none text-center text-xs-left">
+                        <div class="footer-break d-none d-md-block"></div>
+                        <ul class="footer-list--inline sup-nav">
+                                <li>
+                                    <a href="https://jobs.dana.com/" >
+                                        Careers <span class="sr-only"></span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://danaincorporated.gcs-web.com/" >
+                                        Investors <span class="sr-only"></span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/newsroom/" >
+                                        Newsroom <span class="sr-only"></span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/suppliers/" >
+                                        Suppliers <span class="sr-only">Suppliers</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/resource-library/" >
+                                        Resources <span class="sr-only">Resources</span>
+                                    </a>
+                                </li>
+                        </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom banner-medium">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-6 text-md-right order-md-last">
+                        <ul class="footer-list--inline terms" epi-edit="Model.Layout.FooterLinks">
+                                <li>
+                                    <a href="/terms-of-use/" >
+                                        Terms of Use <span class="sr-only"></span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/privacy-notice/" >
+                                        Privacy Notice <span class="sr-only"></span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/sitemap/" >
+                                        Sitemap <span class="sr-only">Sitemap</span>
+                                    </a>
+                                </li>
+                        </ul>
+                        <ul class="footer-list--inline social" epi-edit="Model.Layout.SocialLinks">
+                                <li>
+                                    <a href="https://www.linkedin.com/company/dana-incorporated" target=&#x27;_blank&#x27;>
+                                        <i class="fab fa-linkedin-in">
+                                            <span class="sr-only">Linked-in</span>
+                                        </i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.youtube.com/user/DanaHoldingCorp" target=&#x27;_blank&#x27;>
+                                        <i class="fab fa-youtube">
+                                            <span class="sr-only">youtube</span>
+                                        </i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.facebook.com/DanaIncorporated/" target=&#x27;_blank&#x27;>
+                                        <i class="fab fa-facebook-f">
+                                            <span class="sr-only">Facebook</span>
+                                        </i>
+                                    </a>
+                                </li>
+                        </ul>
+                </div>
+                <div class="col-md-5 col-lg-6 order-md-first">
+                    <div class="divide-xs-20 divide-md-0"></div>
+                    <span class="copyright mr-4 mr-lg-5" epi-edit="Model.Layout.FooterCopyright">
+                        Copyright &#xA9;  2026 Dana Limited. All Rights Reserved
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    </div>
+
+
+
+
+    <script nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7" type="text/javascript">
+        var requestAnimFrame = function () {
+            return (
+                window.requestAnimationFrame ||
+                window.webkitRequestAnimationFrame ||
+                window.mozRequestAnimationFrame ||
+                window.oRequestAnimationFrame ||
+                window.msRequestAnimationFrame ||
+                function (/* function */ callback) {
+                    window.setTimeout(callback, 1000 / 60);
+                }
+            );
+        }();
+    </script>
+
+    <script type="text/javascript" src="/Static/js/popper.min.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+    <script type="text/javascript" src="/Static/js/bootstrap.min.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+    <script type="text/javascript" src="/Static/js/all.min.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+    <script type="text/javascript" src="/Static/js/hoverIntent.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+    <script type="text/javascript" src="/Static/js/superfish.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+    <script type="text/javascript" src="/Static/js/simple-lightbox.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+    <script type="text/javascript" src="/Static/js/custom-lightbox.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+    <script type="text/javascript" src="/Static/js/isInViewport.min.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+    <script type="text/javascript" src="/Build/js/app.js" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7"></script>
+
+
+
+
+
+    <script nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7" src="/ClientResources/Scripts/find.js"></script>
+<script defer="defer" nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7" src="/Util/Find/epi-util/find.js"></script>
+<script nonce="39cbe46a-8ac8-41e0-a966-ed192baa88e7">
+document.addEventListener('DOMContentLoaded',function(){if(typeof FindApi === 'function'){var api = new FindApi();api.setApplicationUrl('/');api.setServiceApiBaseUrl('/find_v2/');api.processEventFromCurrentUri();api.bindWindowEvents();api.bindAClickEvent();api.sendBufferedEvents();}})
+</script>
+
+
+
+
+
+</body>
+    </html>
